@@ -1,0 +1,126 @@
+/* QuotationForm.css */
+.quotation-form-container {
+  max-width: 800px; /* Adjusted for dashboard */
+  margin: 10px auto;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.quotation-form-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 18px; /* Smaller font size */
+}
+
+.quotation-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Reduced gap between form elements */
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 10px; /* Gap between grid items */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 3px; /* Reduced margin */
+  color: #555;
+  font-size: 12px; /* Smaller font size */
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 6px; /* Reduced padding */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px; /* Smaller font size */
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px; /* Reduced height */
+}
+
+.quotation-form-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px; /* Reduced margin */
+}
+
+.quotation-form-container table th,
+.quotation-form-container table td {
+  padding: 8px; /* Reduced padding */
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container table th {
+  background-color: #007bff;
+  color: white;
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container table td input {
+  width: 100%;
+  padding: 4px; /* Reduced padding */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container table td button {
+  padding: 4px 8px; /* Reduced padding */
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container table td button:hover {
+  background-color: #c82333;
+}
+
+.quotation-form-container button[type="button"] {
+  padding: 6px 12px; /* Reduced padding */
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 8px; /* Reduced margin */
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container button[type="button"]:hover {
+  background-color: #0056b3;
+}
+
+.quotation-form-container button[type="submit"] {
+  padding: 8px 16px; /* Reduced padding */
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 15px; /* Reduced margin */
+  font-size: 12px; /* Smaller font size */
+}
+
+.quotation-form-container button[type="submit"]:hover {
+  background-color: #218838;
+}

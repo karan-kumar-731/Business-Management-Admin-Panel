@@ -1,0 +1,94 @@
+/* Add these styles to your existing CSS */
+
+/* Comment cell styling */
+.view-task-container .comment-cell {
+  position: relative;
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+/* Comment hover effect */
+.view-task-container .comment-cell:hover .comment-popup {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Enhanced comment popup */
+.comment-popup {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 300px; /* Wider for better readability */
+  max-height: 400px; /* Taller to show more content */
+  background: #2a2a3c; /* Dark theme matching your container */
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 15px;
+  overflow-y: auto;
+  z-index: 1001;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  display: none; /* Hidden by default */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.comment-popup h4 {
+  margin: 0 0 15px;
+  font-size: 16px;
+  color: #007bff; /* Accent color */
+}
+
+.comment-item {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #444;
+}
+
+.comment-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.comment-item strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #eee;
+}
+
+.comment-item p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* Add pointer arrow to popup */
+.comment-popup::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 20px;
+  border-width: 8px;
+  border-style: solid;
+  border-color: transparent transparent #2a2a3c transparent;
+}
+
+/* Make sure the popup doesn't get cut off by container */
+.view-task-container {
+  overflow: visible !important;
+}
+
+/* Adjust DataTable cell padding for better hover area */
+.view-task-container .rdt_TableCell {
+  padding: 12px 8px !important;
+}

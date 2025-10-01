@@ -1,0 +1,133 @@
+/* Sales.css */
+.sales-dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px;
+  height: auto; /* Adjusted height to auto for better content fitting */
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dashboard-header h1 {
+  color: #2c3e50;
+  font-size: 22px;
+  margin: 0;
+  text-align: center; /* Directly center the text in the header */
+  flex-grow: 1; /* Allow the heading to take up available space */
+}
+
+.user-info {
+  text-align: right;
+  font-size: 12px;
+  color: #555;
+}
+
+.username {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.performance-section {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.performance-section h2 {
+  color: #2c3e50;
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.section-description {
+  color: #666;
+  margin-bottom: 0;
+  font-size: 10px;
+}
+
+.dashboard-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; /* Allow cards to wrap to the next line on smaller screens */
+}
+
+.dashboard-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 300px; /* Minimum width for columns to prevent overly narrow cards */
+}
+
+.dashboard-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 15px;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  display: flex; /* Use flexbox for card content alignment */
+  flex-direction: column;
+  justify-content: center; /* Vertically center content */
+  align-items: center; /* Horizontally center content */
+  text-align: center; /* Center text within the card */
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  border-color: #3498db;
+}
+
+.dashboard-card h3 {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.dashboard-card p {
+  color: #666;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    flex-direction: column;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: center; /* Center items in the header on smaller screens */
+    text-align: center; /* Center text within the header on smaller screens */
+  }
+
+  .dashboard-header h1 {
+    flex-grow: 0; /* Don't let the heading take up extra space in the column layout */
+    margin-bottom: 8px; /* Add some space below the heading */
+  }
+
+  .user-info {
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .dashboard-column {
+    min-width: auto; /* Allow columns to take full width on smaller screens */
+  }
+}

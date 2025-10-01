@@ -1,0 +1,200 @@
+/* Container */
+.vendor-container {
+  padding: 8px;
+  background-color: #fff;
+}
+
+/* Buttons (Add New Vendor) */
+.add-btn {
+  background-color: rgb(30, 58, 138);
+  color: #fff;
+  border: none;
+  padding: 3px 6px;
+  font-size: 10px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-bottom: 8px;
+}
+
+.add-btn:hover {
+  background-color: rgb(180, 100, 5);
+}
+
+/* Heading */
+.vendor-container h2 {
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+/* Table */
+.vendor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+/* Table Headers */
+.vendor-table th {
+  background-color: rgb(217, 119, 6);
+  color: rgb(107, 76, 28);
+  font-weight: 600;
+  padding: 6px;
+  text-align: left;
+  font-size: 12px;
+  border: 1px solid #ddd;
+}
+
+/* Table Cells */
+.vendor-table td {
+  padding: 6px;
+  text-align: left;
+  border: 1px solid #ddd;
+  font-size: 12px;
+  color: #000;
+}
+
+.vendor-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Action Buttons */
+.vendor-table td .action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.vendor-table td button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 10px;
+  padding: 2px;
+}
+
+/* Specific Button Colors */
+.edit-btn {
+  color: #28a745;
+}
+
+.edit-btn:hover {
+  color: #218838;
+}
+
+.delete-btn {
+  color: #dc3545;
+}
+
+.delete-btn:hover {
+  color: #c82333;
+}
+
+.download-btn {
+  color: #007bff;
+}
+
+.download-btn:hover {
+  color: #0056b3;
+}
+
+.details-btn {
+  color: #007bff;
+}
+
+.details-btn:hover {
+  color: #0056b3;
+}
+
+/* Details Row */
+.details-row td {
+  background-color: #fafafa;
+  padding: 8px;
+  font-size: 12px;
+  border: 1px solid #ddd;
+}
+
+/* Details Content */
+.details-content p {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #000;
+}
+
+/* Edit Form Modal */
+.edit-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 16px; /* Increased padding for larger form */
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 600px; /* Increased width */
+  max-height: 80vh; /* Limit height */
+  overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+.edit-form h3 {
+  font-size: 16px; /* Slightly larger heading */
+  color: #000;
+  margin-bottom: 12px;
+}
+
+.edit-form form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two-column layout */
+  gap: 12px;
+}
+
+.edit-form label {
+  font-size: 12px;
+  color: #000;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.edit-form input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.edit-form .form-buttons {
+  grid-column: 1 / -1; /* Span across both columns */
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-form button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+}
+
+.edit-form button:hover {
+  background-color: #333;
+}
+
+.edit-form button[type="button"] {
+  background-color: #d93025;
+}
+
+.edit-form button[type="button"]:hover {
+  background-color: #b71c1c;
+}

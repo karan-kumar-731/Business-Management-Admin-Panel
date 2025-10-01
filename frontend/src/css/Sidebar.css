@@ -1,0 +1,293 @@
+/* Sidebar Styles */
+.sidebar {
+  width: 220px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  padding: 10px 0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  transition: transform 0.3s ease-in-out;
+  align-items: center;
+  overflow-y: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  font-family: 'Roboto', sans-serif;
+  z-index: 1000;
+}
+
+/* Default visibility for larger screens */
+@media screen and (min-width: 481px) {
+  .sidebar {
+    transform: translateX(0);
+  }
+  .main-content {
+    margin-left: 220px;
+    transition: margin-left 0.3s ease-in-out;
+  }
+}
+
+/* Toggle behavior for mobile */
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar:not(.open) {
+  transform: translateX(-100%);
+}
+
+.logo {
+  width: 150px;
+  margin: 10px auto 15px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Sidebar Menu */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.sidebar ul li {
+  width: 90%;
+  margin: 5px 0;
+  transition: all 0.2s ease;
+}
+
+.sidebar ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 8px 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #41250a;
+  border-radius: 5px;
+  transition: background-color 0.3s, transform 0.2s;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  gap: 10px;
+}
+
+.sidebar ul li a:hover {
+  background-color: #5a3410;
+  transform: translateY(-2px);
+}
+
+.sidebar ul li a.active {
+  background-color: #124a8f; /* Distinct color for active item */
+  font-weight: 600; /* Slightly bolder */
+  transform: translateY(0); /* No hover lift when active */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+}
+
+/* Submenu Styling */
+.vendor-menu {
+  width: 90%;
+  background-color: #41250a;
+  color: #ffffff;
+  font-size: 13px;
+  padding: 8px 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  transition: background-color 0.3s, transform 0.2s;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  gap: 10px;
+}
+
+.vendor-menu:hover {
+  background-color: #5a3410;
+  transform: translateY(-2px);
+}
+
+.vendor-menu.active {
+  background-color: #124a8f;
+  font-weight: 600;
+  transform: translateY(0);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 0;
+  width: 90%;
+  background-color: #41250a;
+  border-radius: 5px;
+  margin: 5px 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.submenu.open {
+  max-height: 200px;
+}
+
+.submenu li {
+  width: 100%;
+}
+
+.submenu li a {
+  font-size: 11px;
+  padding: 6px 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  box-shadow: none;
+  gap: 10px;
+}
+
+.submenu li a:hover {
+  background-color: #124a8f;
+}
+
+.submenu li a.active {
+  background-color: #0e3d73; /* Slightly darker shade for submenu active */
+  font-weight: 600;
+  transform: translateY(0);
+}
+
+/* Logout Section */
+.logout {
+  background-color: #f00e0e;
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  padding: 5px 10px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  gap: 5px;
+  z-index: 1002;
+}
+
+.logout button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease;
+}
+
+.logout button:hover {
+  transform: scale(1.1);
+}
+
+.logout .user-name {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Toggle Button Styles */
+.sidebar-toggle-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #000000;
+  cursor: pointer;
+  padding: 8px;
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1001;
+  transition: transform 0.2s ease;
+}
+
+.sidebar-toggle-btn:hover {
+  transform: rotate(90deg);
+}
+
+/* Tablet (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .sidebar ul li a,
+  .vendor-menu {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .submenu li a {
+    font-size: 10px;
+  }
+
+  .main-content {
+    margin-left: 180px;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .sidebar-toggle-btn {
+    display: block;
+  }
+
+  .sidebar {
+    width: 160px;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open + .main-content {
+    margin-left: 0;
+  }
+
+  .logo {
+    width: 100px;
+  }
+
+  .sidebar ul li a,
+  .vendor-menu {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .submenu li a {
+    font-size: 9px;
+  }
+
+  .logout {
+    max-width: 120px;
+  }
+
+  .logout .user-name {
+    font-size: 10px;
+    max-width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,312 @@
+.users-page {
+  padding: 20px !important;
+  background-color: #f8f9fa !important;
+  min-height: 100vh !important;
+  position: relative !important;
+}
+
+.users-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 20px !important;
+}
+
+.users-header h2 {
+  font-size: 24px !important;
+  font-weight: bold !important;
+  color: #333 !important;
+}
+
+.add-user-btn {
+  background-color: #007bff !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  border: none !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+  font-size: 16px !important;
+}
+
+.add-user-btn:hover {
+  background-color: #0056b3 !important;
+}
+
+.table-container {
+  overflow-x: auto !important;
+  position: relative !important;
+  z-index: 1 !important; /* Below modal */
+}
+
+.users-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: white !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1) !important;
+  margin-top: 20px !important;
+}
+
+.users-table th {
+  background-color: rgb(217, 119, 6) !important;
+  color: white !important;
+  font-weight: bold !important;
+  padding: 15px !important;
+  text-align: left !important;
+}
+
+.users-table th, .users-table td {
+  border-bottom: 2px solid #ddd !important;
+  padding: 15px !important;
+  text-align: left !important;
+  color: #000 !important;
+  opacity: 1 !important;
+  font-weight: bold !important;
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+
+.users-table tr:nth-child(even) {
+  background-color: #f9f9f9 !important;
+}
+
+.edit-btn, .delete-btn {
+  padding: 8px 15px !important;
+  border: none !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+  margin-right: 8px !important;
+}
+
+.edit-btn {
+  background-color: #28a745 !important;
+  color: white !important;
+}
+
+.edit-btn:hover {
+  background-color: #218838 !important;
+}
+
+.delete-btn {
+  background-color: #dc3545 !important;
+  color: white !important;
+}
+
+.delete-btn:hover {
+  background-color: #c82333 !important;
+}
+
+.delete-btn:disabled {
+  background-color: #aaa !important;
+  cursor: not-allowed !important;
+}
+
+.no-data {
+  text-align: center !important;
+  font-weight: bold !important;
+  color: #666 !important;
+  padding: 20px !important;
+  font-size: 18px !important;
+}
+
+.edit-modal {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  z-index: 1000 !important; /* Above table */
+}
+
+.modal-content {
+  background: white !important;
+  padding: 20px !important;
+  border-radius: 8px !important;
+  width: 90% !important;
+  max-width: 400px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  z-index: 1001 !important; /* Ensure content is above modal background */
+}
+
+.modal-content label {
+  font-weight: bold !important;
+  margin-top: 10px !important;
+}
+
+.modal-content input,
+.modal-content select {
+  padding: 8px !important;
+  margin-top: 5px !important;
+  border: 1px solid #ccc !important;
+  border-radius: 4px !important;
+}
+
+.modal-buttons {
+  display: flex !important;
+  justify-content: space-between !important;
+  margin-top: 15px !important;
+}
+
+.save-btn {
+  background: green !important;
+  color: white !important;
+  padding: 8px 15px !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+.cancel-btn {
+  background: red !important;
+  color: white !important;
+  padding: 8px 15px !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+.disabled-input {
+  background: #eee !important;
+  cursor: not-allowed !important;
+}
+
+.access-modal {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  z-index: 1002 !important; /* Above edit modal */
+}
+
+.access-modal-content {
+  background: white !important;
+  padding: 20px !important;
+  border-radius: 8px !important;
+  width: 90% !important;
+  max-width: 600px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  z-index: 1003 !important; /* Ensure content is above modal background */
+}
+
+.access-btn {
+  background: #007bff !important;
+  color: white !important;
+  padding: 8px 15px !important;
+  border: none !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  margin-top: 10px !important;
+}
+
+.access-btn:hover {
+  background: #0056b3 !important;
+}
+
+.close-modal-btn {
+  background: #dc3545 !important;
+  color: white !important;
+  padding: 8px 15px !important;
+  border: none !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  margin-top: 15px !important;
+}
+
+.close-modal-btn:hover {
+  background: #c82333 !important;
+}
+
+/* Tablet responsiveness (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .users-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .users-header h2 {
+    font-size: 20px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .add-user-btn {
+    padding: 8px 15px !important;
+    font-size: 14px !important;
+  }
+
+  .users-table th, .users-table td {
+    padding: 10px !important;
+    font-size: 11px !important;
+  }
+
+  .edit-btn, .delete-btn {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+  }
+
+  .modal-content {
+    width: 85% !important;
+  }
+}
+
+/* Mobile responsiveness (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .users-page {
+    padding: 10px !important;
+  }
+
+  .users-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .users-header h2 {
+    font-size: 18px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .add-user-btn {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+    width: 100% !important;
+  }
+
+  .users-table th, .users-table td {
+    padding: 8px !important;
+    font-size: 10px !important;
+  }
+
+  .edit-btn, .delete-btn {
+    padding: 5px 10px !important;
+    font-size: 11px !important;
+    margin-right: 5px !important;
+  }
+
+  .modal-content {
+    width: 95% !important;
+    padding: 15px !important;
+  }
+
+  .modal-content input,
+  .modal-content select {
+    padding: 6px !important;
+  }
+
+  .save-btn, .cancel-btn {
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+  }
+
+  .no-data {
+    font-size: 16px !important;
+    padding: 15px !important;
+  }
+}

@@ -1,0 +1,424 @@
+/* PreSalesData.css */
+.pre-sale-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pre-sale-container h2 {
+  font-size: 1.8em;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 4px;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tabs button.active {
+  background-color: #ff6f61;
+  color: white;
+}
+
+.tabs button:hover {
+  background-color: #ccc;
+}
+
+.data-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.action-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.action-bar select,
+.action-bar button {
+  padding: 8px;
+  font-size: 1em;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.action-bar button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.action-bar button:hover {
+  background-color: #0056b3;
+}
+
+.table-container {
+  max-height: 400px;
+  overflow-x: auto;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.table-container table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+}
+
+.table-container th,
+.table-container td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  color: #000000; /* Ensure all text is black */
+}
+
+.table-container th {
+  background-color: #007bff;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.table-container td {
+  color: #000000; /* Explicitly set table data text to black */
+}
+
+.table-container tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.table-container tr:hover {
+  background-color: #e0e0e0;
+}
+
+.table-container .view-details {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.table-container .view-details:hover {
+  background-color: #0056b3;
+}
+
+.table-container .edit-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.table-container .edit-btn:hover {
+  background-color: #218838;
+}
+
+.table-container .delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.table-container .delete-btn:hover {
+  background-color: #c82333;
+}
+
+.upload-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.upload-options {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-options label {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upload-options input[type="file"] {
+  display: none;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #000000; /* Ensure form labels are black */
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1em;
+  color: #000000; /* Ensure form input text is black */
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-actions .submit-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.form-actions .submit-btn:hover {
+  background-color: #218838;
+}
+
+.form-actions .cancel-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.form-actions .cancel-btn:hover {
+  background-color: #c82333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pre-sale-container {
+    padding: 10px;
+  }
+
+  .pre-sale-container h2 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .tabs button {
+    padding: 8px 15px;
+    font-size: 0.9em;
+    flex: 1 1 100px;
+  }
+
+  .data-section {
+    padding: 10px;
+  }
+
+  .action-bar {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .action-bar select,
+  .action-bar button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .table-container {
+    max-height: 300px;
+  }
+
+  .table-container th,
+  .table-container td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .table-container .view-details,
+  .table-container .edit-btn,
+  .table-container .delete-btn {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+
+  .upload-section {
+    padding: 10px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .pre-sale-container {
+    padding: 5px;
+  }
+
+  .pre-sale-container h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+
+  .tabs button {
+    padding: 6px 10px;
+    font-size: 0.8em;
+    flex: 1 1 80px;
+  }
+
+  .table-container th,
+  .table-container td {
+    padding: 6px;
+    font-size: 10px;
+  }
+
+  .table-container .view-details,
+  .table-container .edit-btn,
+  .table-container .delete-btn {
+    padding: 3px 6px;
+    font-size: 9px;
+  }
+
+  .upload-options label {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+
+  .form-group label {
+    font-size: 0.9em;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    padding: 6px;
+    font-size: 0.9em;
+  }
+
+  .form-actions button {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+}/* Force select and option styling */
+select,
+select option {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-weight: 500 !important;
+  border: 1px solid #ccc !important;
+  padding: 6px;
+}
+
+/* When select is disabled */
+select:disabled {
+  background-color: #e0e0e0 !important;
+  color: #777 !important;
+}
+select.form-control, 
+select option {
+  color: #000 !important;         /* Make text inside visible */
+  background-color: #fff !important; /* Ensure dropdown is white */
+}
+
+select option:checked {
+  background-color: #007bff !important; /* Optional: Blue background on select */
+  color: #fff !important;
+}
+#employee {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+.employee-dropdown,
+.employee-dropdown option {
+  color: #000 !important;
+  background-color: #fff !important;
+  font-size: 14px !important;
+  padding: 5px;
+  line-height: 1.5;
+}
+
+.employee-dropdown option:checked {
+  background-color: #007bff !important;
+  color: #fff !important;
+}
+select,
+select option {
+  all: unset;
+  display: block;
+  color: #000 !important;
+  background-color: #fff !important;
+  padding: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+select option {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+
+select:focus {
+  outline: none;
+  box-shadow: 0 0 5px #007bff;
+}

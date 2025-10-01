@@ -1,0 +1,169 @@
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #d97706, #f59e0b);
+  color: #fff;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  background-color: rgb(217, 119, 6);
+  padding: 10px 15px; /* Reduced from 15px 20px */
+  font-size: 20px; /* Reduced from 24px */
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.content {
+  flex: 1;
+  padding: 15px; /* Reduced from 20px */
+  overflow-y: auto;
+  background: linear-gradient(to right, #d97706, #f59e0b);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px; /* Reduced from 250px */
+  background-color: #5a3c17;
+  padding: 15px; /* Reduced from 20px */
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #6b4c1c #5a3c17;
+}
+
+.sidebar .logo {
+  width: 70%; /* Reduced from 80% */
+  margin: 0 auto 10px; /* Reduced from 15px */
+  display: block;
+}
+
+.sidebar ul {
+  flex-grow: 1;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 8px; /* Reduced from 10px */
+}
+
+.sidebar ul li a,
+.vendor-menu,
+.expense-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centered text and icons */
+  padding: 10px; /* Reduced from 12px 15px */
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px; /* Slightly reduced from 5px */
+  transition: background 0.3s ease-in-out;
+  cursor: pointer;
+  font-size: 14px; /* Reduced from 16px */
+  font-weight: 500;
+}
+
+.sidebar ul li a:hover,
+.vendor-menu:hover,
+.expense-menu:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 10px; /* Reduced from 15px */
+}
+
+.submenu li a {
+  padding: 8px; /* Reduced from 10px */
+  display: block;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px; /* Reduced from 5px */
+}
+
+.submenu li a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.vendor-menu i,
+.expense-menu i {
+  margin-left: 8px; /* Reduced from 10px */
+  transition: transform 0.3s;
+  font-size: 12px; /* Reduced from 14px */
+}
+
+.vendor-menu.open i,
+.expense-menu.open i {
+  transform: rotate(180deg);
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px; /* Reduced from 8px */
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #5a3c17;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #8d6d3b;
+  border-radius: 3px; /* Reduced from 4px */
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #a0784e;
+}
+
+/* Logout Button */
+.logout-container {
+  padding: 8px 0; /* Reduced from 10px */
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.logout-btn {
+  width: 85%; /* Reduced from 90% */
+  background: linear-gradient(to right, #d97706, #f59e0b);
+  color: #fff;
+  border: none;
+  padding: 10px; /* Reduced from 12px */
+  font-size: 14px; /* Reduced from 16px */
+  cursor: pointer;
+  border-radius: 4px; /* Reduced from 5px */
+  transition: transform 0.2s, background 0.3s;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(to right, #b35c04, #cf7507);
+  transform: scale(1.03); /* Slightly reduced from 1.05 */
+}
+select option {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+
+select {
+  background-color: #fff !important;
+  color: #000 !important;
+}

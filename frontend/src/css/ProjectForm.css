@@ -1,0 +1,101 @@
+/* ProjectForm.css */
+.project-form-container {
+  max-width: 800px; /* Increased to accommodate all fields */
+  margin: 5px auto;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  overflow-x: auto; /* Added to handle overflow horizontally */
+}
+
+.project-form-container h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 16px;
+}
+
+.project-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two-column layout */
+  gap: 5px;
+  width: 100%; /* Ensure grid takes full width */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Ensure each group takes full width */
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 2px;
+  color: #555;
+  font-size: 10px;
+  white-space: nowrap; /* Prevent label wrapping */
+}
+
+.form-group input,
+.form-group select {
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 10px;
+  width: 100%; /* Ensure inputs take full width of the group */
+  box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"] {
+  height: 25px;
+}
+
+.form-group input[readOnly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.project-form-container button {
+  padding: 5px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 10px;
+  width: 80px;
+}
+
+.project-form-container button:hover {
+  background-color: #218838;
+}
+
+.project-form-container button[type="button"] {
+  background-color: #007bff;
+}
+
+.project-form-container button[type="button"]:hover {
+  background-color: #0056b3;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr; /* Stack columns on small screens */
+  }
+}

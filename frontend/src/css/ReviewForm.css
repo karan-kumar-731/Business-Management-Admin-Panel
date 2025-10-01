@@ -1,0 +1,249 @@
+.review-task-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.company-header {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-heading {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.review-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.employee-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+  margin-bottom: 20px;
+}
+
+.info-row {
+  display: contents;
+}
+
+.employee-info label {
+  font-weight: bold;
+  color: #333;
+  padding-right: 10px;
+}
+
+.employee-info input,
+.employee-info select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  width: 100%;
+}
+
+.employee-info input:disabled {
+  background-color: #f9f9f9;
+  color: #666;
+}
+
+.date-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.date-range input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.date-range span {
+  font-size: 14px;
+  color: #333;
+}
+
+.date-range .error {
+  grid-column: 1 / -1;
+  margin-top: 5px;
+}
+
+.policy-text {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.parameters-heading {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.keypoints-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 12px;
+  color: #333;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.keypoints-header span:first-child {
+  flex: 3;
+}
+
+.keypoints-header span:last-child {
+  flex: 1;
+  text-align: center;
+}
+
+.keypoint-row {
+  display: grid;
+  grid-template-columns: 3fr 1fr 2fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.keypoint-row label {
+  font-size: 12px;
+  color: #333;
+}
+
+.score-input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  width: 100%;
+  text-align: center;
+}
+
+.comment-input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  width: 100%;
+}
+
+.error-container {
+  grid-column: 1 / -1;
+  margin-top: -10px;
+}
+
+.error {
+  color: red;
+  font-size: 10px;
+}
+
+.total-marks {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.total-marks h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.review-task-form h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.review-task-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #333;
+  resize: vertical;
+  min-height: 80px;
+  width: 100%;
+}
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.submit-btn,
+.download-btn,
+.download-blank-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #218838;
+}
+
+.download-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+}
+
+.download-blank-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.download-blank-btn:hover {
+  background-color: #5a6268;
+}
+
+.form-footer {
+  text-align: center;
+  font-size: 10px;
+  color: #555;
+  margin-top: 20px;
+  line-height: 1.4;
+}

@@ -1,0 +1,58 @@
+.create-task-container {
+    padding: 20px;
+    background-color: #1e1e2f;
+    color: #fff !important;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+  }
+  
+  .task-input {
+    margin-bottom: 15px;
+  }
+  
+  .task-input input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background-color: #2e2e3e;
+    color: #fff;
+  }
+  
+  .task-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .task-buttons button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .task-buttons button:hover {
+    background-color: #45a049;
+  }
+  .task-input textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .task-input select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+  }

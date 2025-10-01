@@ -1,0 +1,361 @@
+/* Ensure the entire page does not scroll */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #d97706, #f59e0b);
+}
+
+/* Ensure the dashboard container takes full viewport height */
+.dashboard-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(to right, #d97706, #f59e0b);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Heading styling */
+.dashboard-container h1 {
+  font-size: 24px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+/* Buttons container */
+.dashboard-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+/* Button styling */
+.nav-btn {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  position: relative; /* Required for pseudo-elements */
+}
+
+.nav-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  opacity: 0;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+
+.nav-btn:hover::before {
+  opacity: 1; /* Subtle shine effect on hover */
+}
+
+.nav-btn::after {
+  content: '➔'; /* Arrow icon */
+  font-size: 12px;
+  margin-left: 8px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.nav-btn:hover::after {
+  opacity: 1; /* Arrow appears on hover */
+}
+
+.nav-btn:hover {
+  background-color: #1557b0;
+}
+
+/* Status counts section */
+.status-counts {
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+/* Status boxes container */
+.status-boxes {
+  display: flex;
+  gap: 10px;
+  flex-grow: 1;
+  justify-content: space-around;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Individual status box */
+.status-box {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: relative; /* Required for pseudo-elements */
+}
+
+.status-box::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: calc(100% + 10px);
+  height: calc(100% + 10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.status-box:hover::before {
+  opacity: 1; /* Border highlight on hover */
+}
+
+.status-box::after {
+  content: 'ℹ'; /* Info icon */
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.status-box:hover::after {
+  opacity: 1; /* Info icon appears on hover */
+}
+
+/* Pending status - Red */
+.status-box.pending {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Completed status - Green */
+.status-box.completed {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+/* In Progress status - Yellow */
+.status-box.in-progress {
+  background-color: #facc15;
+  color: #000000;
+}
+
+/* Status box heading */
+.status-box h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* Status box value */
+.status-box p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Chart container */
+.chart-container {
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  flex-grow: 0.8;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 200px;
+  position: relative; /* Required for pseudo-elements */
+}
+
+.chart-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.05), transparent);
+  pointer-events: none; /* Ensures it doesn’t block interaction */
+}
+
+.chart-container::after {
+  content: '📊'; /* Chart icon */
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  font-size: 16px;
+  opacity: 0.5;
+}
+
+/* Ensure the chart itself fits within the container */
+.chart-container canvas {
+  max-height: 150px;
+  width: 90%;
+}
+
+/* Tablet (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .dashboard-container {
+    padding: 8px;
+  }
+
+  .dashboard-container h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .dashboard-buttons {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .nav-btn::after {
+    font-size: 10px; /* Smaller arrow on tablet */
+  }
+
+  .status-boxes {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .status-box {
+    padding: 10px;
+  }
+
+  .status-box h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .status-box p {
+    font-size: 18px;
+  }
+
+  .chart-container {
+    padding: 8px;
+    max-height: 180px;
+  }
+
+  .chart-container canvas {
+    max-height: 130px;
+    width: 85%;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .dashboard-container {
+    padding: 6px;
+  }
+
+  .dashboard-container h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .dashboard-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .nav-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    width: 100%; /* Full width buttons */
+  }
+
+  .nav-btn::after {
+    font-size: 10px; /* Smaller arrow on mobile */
+  }
+
+  .status-counts {
+    margin-bottom: 8px;
+  }
+
+  .status-boxes {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .status-box {
+    padding: 8px;
+  }
+
+  .status-box h3 {
+    font-size: 13px;
+    margin-bottom: 3px;
+  }
+
+  .status-box p {
+    font-size: 16px;
+  }
+
+  .status-box::after {
+    font-size: 10px; /* Smaller info icon on mobile */
+  }
+
+  .chart-container {
+    padding: 6px;
+    max-height: 150px;
+    flex-grow: 1; /* Allow it to take available space */
+  }
+
+  .chart-container canvas {
+    max-height: 100px;
+    width: 100%;
+  }
+
+  .chart-container::after {
+    font-size: 12px; /* Smaller chart icon on mobile */
+  }
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.check-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.check-btn {
+  padding: 8px 16px;
+  background-color: #6200ea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.time-display {
+  margin-top: 20px;
+  background: #f2f2f2;
+  padding: 15px;
+  border-radius: 8px;
+  color: #000000;
+}
